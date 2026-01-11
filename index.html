@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Alexander Sichitiu">
+    <title>Alexander Sichitiu | Assignment #1 </title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>Alexander Sichitiu</h1>
+            <p class="tagline">Third year SILS student and student athelete</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="about-section">
+            <div class="container">
+                <div class="profile-grid">
+                    <div class="profile-image">
+                        <img src="crop.webp" alt="Alexander Sichitiu" id="profile-photo">
+                    </div>
+                    <div class="profile-content">
+                        <h2>About Me</h2>
+                        <p>Hello! I'm Alexander Sichitiu, a third year student at the University of North Carolina and a student athelete on the UNC men's fencing team. When I'm not studying or practicing, I enjoy playing guitar, cooking new things, and spending time with my friends.</p>
+                        
+                        <h2>Purpose of This Page</h2>
+                        <p>This website serves as my first assignment for INLS 572: Web development. Here, I attempt to showcase my knowledge of HTML and CSS in a visually pleasing manner. I included ways to get in touch, so please let me know what's missing or could be improved for future assignemnts!</p>
+                        
+                        <div class="contact-info">
+                            <h3>Get In Touch</h3>
+                            <p>Email: <a href="mailto:alex.sichitiu@gmail.com">alex.sichitiu@gmail.com</a></p>
+                            <p>LinkedIn: <a href="https://www.linkedin.com/in/alexsichitiu/" target="_blank">linkedin.com/in/alexsichitiu</a></p>
+                            <p>GitHub: <a href="https://github.com/al3xisblu3" target="_blank">github.com/al3xisblu3</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year">2026</span> Alexander Sichitiu. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Update current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
